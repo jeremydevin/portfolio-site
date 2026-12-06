@@ -57,7 +57,7 @@ const TimeBankPrivacyPolicy: React.FC = () => {
         </div>
         <h1>TimeBank Privacy Policy</h1>
         <p style={{ fontSize: 'var(--text-sm)', fontWeight: 500, color: 'var(--color-text-muted)', marginTop: 'var(--space-2)' }}>
-          Last Updated: July 1, 2026
+          Last Updated: December 6, 2026
         </p>
       </header>
 
@@ -148,10 +148,10 @@ const TimeBankPrivacyPolicy: React.FC = () => {
               <span style={{ width: 8, height: 8, borderRadius: '50%', background: 'var(--color-accent)', display: 'inline-block' }}></span>
               Analytics Data
             </h3>
-            <p>We use Firebase Analytics to collect anonymized usage statistics, including:</p>
+            <p>We use Firebase to collect anonymized usage statistics and crash reports:</p>
             <ul>
               <li>App launch events</li>
-              <li>Feature usage (e.g., goal completion, morning routine completion)</li>
+              <li>Feature usage events, sent by name only (e.g., "apps unlocked", "morning routine completed")</li>
               <li>Crash reports (via Firebase Crashlytics)</li>
             </ul>
             <div style={{
@@ -162,7 +162,7 @@ const TimeBankPrivacyPolicy: React.FC = () => {
               fontSize: 'var(--text-sm)',
               marginTop: 'var(--space-3)',
             }}>
-              This data is anonymized and does not include your Health data, Screen Time data, or personal identifiers. We use this information solely to improve app stability and user experience.
+              This data is anonymized and never includes your Health data (such as step counts or exercise minutes), Screen Time data, gratitude entries, or personal identifiers. We use this information solely to improve app stability and user experience.
             </div>
           </div>
 
@@ -172,7 +172,7 @@ const TimeBankPrivacyPolicy: React.FC = () => {
               iCloud Sync
             </h3>
             <p>
-              If you have iCloud enabled, the App uses Apple's iCloud Key-Value Storage to sync your goals, credits, and activity log across your devices. This data is stored in your personal iCloud account and is subject to{' '}
+              If you have iCloud enabled, the App uses Apple's iCloud Key-Value Storage to sync your gratitude journal entries and your goal and morning routine settings across your devices. Your screen time credits, unlock status, daily progress, and activity log stay on each device and are not synced. This data is stored in your personal iCloud account and is subject to{' '}
               <a href="https://www.apple.com/legal/privacy/en-ww/" target="_blank" rel="noopener noreferrer">
                 Apple's Privacy Policy
               </a>.
@@ -190,7 +190,7 @@ const TimeBankPrivacyPolicy: React.FC = () => {
             <li>Calculate screen time credits based on your activity goals</li>
             <li>Block and unblock apps according to your preferences</li>
             <li>Display your progress and activity history within the App</li>
-            <li>Sync your data across devices via iCloud</li>
+            <li>Sync your gratitude entries and settings across your devices via iCloud</li>
             <li>Diagnose and fix app crashes and technical issues</li>
           </ul>
         </section>
